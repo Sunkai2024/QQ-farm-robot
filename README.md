@@ -86,11 +86,3 @@ journalctl --user -u qqfarm@main -n 50
 ```
 
 如果需要退出 SSH 后继续运行，按服务器政策为自己的用户启用 linger。服务会重启可恢复的异常；退出码 `1`（启动问题）或 `43`（所有凭据失效）停止自动重启。补齐依赖或更新凭据后执行 `systemctl --user reset-failed qqfarm@main` 与 `systemctl --user restart qqfarm@main`。
-
-## 发布前
-
-1. 确认 `Xx1aoy1/qq-farm` 基础代码的再分发授权及兼容的分发条款，保留原作者署名及牧场参考项目的 GPL 许可。
-2. 运行 `npm run check`、`npm test`、`npm run selftest`，阅读扫描结果。
-3. 只上传本去敏目录中的源码与示例，检查 `git status --short`、`git diff --cached`；不要使用 `git add -f` 添加被忽略的数据。
-
-不要把运行目录、`.env`、真实 HAR/BIN、账号状态或完整日志混进仓库。自动扫描有覆盖范围限制，新增文件需要人工复核。凭据及日志处理见 [SECURITY.md](SECURITY.md)。实验性扫码、原始响应诊断和第三方二维码图床调用已从发布副本移除。
