@@ -4,7 +4,7 @@ Node.js 运行的农场、好友巡查与牧场自动化脚本，基于 [Xx1aoy1
 
 ## 项目来源与致谢
 
-本项目的大量基础代码来自 **[Xx1aoy1/qq-farm](https://github.com/Xx1aoy1/qq-farm)**，最初部署使用提交 [`b131b399052ba012b50956e23bb870bb1161dfc9`](https://github.com/Xx1aoy1/qq-farm/commit/b131b399052ba012b50956e23bb870bb1161dfc9)，核心文件为 [`src/qqfarm.js`](https://github.com/Xx1aoy1/qq-farm/blob/b131b399052ba012b50956e23bb870bb1161dfc9/src/qqfarm.js)。感谢原项目作者与贡献者的工作。
+本项目的大量基础代码来自 **[Xx1aoy1/qq-farm](https://github.com/Xx1aoy1/qq-farm)**，核心文件为 [`src/qqfarm.js`](https://github.com/Xx1aoy1/qq-farm/blob/b131b399052ba012b50956e23bb870bb1161dfc9/src/qqfarm.js)。感谢原项目作者与贡献者的工作。
 
 沿用和参考的基础包括登录与网关通信、WebSocket 客户端、protobuf 编解码与协议结构、WASM 加密调用方式、作物表以及农场、好友、任务和通知等基础逻辑。本项目是在这些基础上继续修改和扩展，后续工作主要包括：好友状态批量查询与成熟优先巡查、种子背包优先处理、按堆栈 UID 出售并核对服务端确认、断线退出处理、牧场集成，以及去敏、测试和部署整理。
 
