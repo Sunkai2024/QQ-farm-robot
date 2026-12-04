@@ -1,0 +1,16 @@
+{
+  "name": "qqfarm-worker",
+  "version": "0.1.0",
+  "private": true,
+  "description": "QQ farm and ranch worker; sanitized source publication draft",
+  "main": "qqfarm.js",
+  "engines": { "node": ">=18" },
+  "license": "SEE LICENSE IN LICENSE",
+  "scripts": {
+    "start": "node qqfarm.js",
+    "test": "node --test test/*.test.js",
+    "check": "node scripts/check-public.js && node --check qqfarm.js && node --check ranch.js",
+    "selftest": "node qqfarm.js selftest --offline",
+    "selftest:crypto": "node qqfarm.js selftest"
+  }
+}

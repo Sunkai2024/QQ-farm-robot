@@ -1,0 +1,23 @@
+[Unit]
+Description=QQ farm and ranch worker (%i)
+After=network-online.target
+Wants=network-online.target
+StartLimitIntervalSec=600
+StartLimitBurst=5
+
+[Service]
+Type=simple
+WorkingDirectory=%h/qqfarm
+EnvironmentFile=%h/.config/qqfarm/%i.env
+Environment=QQFARM_NO_ENV_FILE=1
+Environment=QQFARM_MODE=loop
+Environment=QQFARM_STATE_DIR=%h/.local/state/qqfarm/%i
+ExecStart=/usr/bin/node %h/qqfarm/qqfarm.js
+Restart=on-failure
+RestartSec=60
+RestartPreventExitStatus=1 43
+UMask=0077
+TimeoutStopSec=30
+
+[Install]
+WantedBy=default.target

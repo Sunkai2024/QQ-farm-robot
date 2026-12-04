@@ -1,0 +1,24 @@
+SOURCE PUBLICATION DRAFT - LICENSE REVIEW REQUIRED
+
+The farm worker is based substantially on Xx1aoy1/qq-farm:
+https://github.com/Xx1aoy1/qq-farm
+Original file: src/qqfarm.js
+Reference commit: b131b399052ba012b50956e23bb870bb1161dfc9
+Credit belongs to the upstream author and contributors for the inherited work.
+
+The upstream file tree and README at that commit contain no explicit license
+grant. Its redistribution license has not yet been established. This file does not
+grant rights that the maintainers have not verified. Do not describe this draft
+as MIT-licensed or as a fully cleared open-source release.
+
+The ranch implementation references DeaAnchora/qq-farm-lsposed, distributed
+under GNU GPL version 3. See THIRD_PARTY_NOTICES.md and LICENSES/GPL-3.0.txt.
+Retain the upstream attribution and comply with the applicable GPL terms when
+distributing derivative work. The GPL text is included for that component; its
+presence does not resolve the unconfirmed redistribution rights of the farm worker.
+
+The client runtime tsdk.wasm is excluded. No redistribution rights for that
+binary are asserted by this project.
+
+Before public release, confirm the upstream permissions and select compatible
+distribution terms. Retain the source attribution in THIRD_PARTY_NOTICES.md.

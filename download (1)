@@ -1,0 +1,42 @@
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+*.env
+env
+*.pem
+*.key
+*.p12
+*.pfx
+.ssh/
+.aws/
+.codex/
+# Runtime and captured traffic
+state/
+.qqfarm/
+runtime/
+*.wasm
+*.har
+*.bin
+*.pcap
+*.pcapng
+*.log
+*.stamp
+*decoded*.json
+friend-gids*.json
+friend-cursor*.json
+ranch-*.json
+openid.json
+dead-codes.json
+captures/
+capture-*/
+# Dependencies, temporary artifacts and editor data
+node_modules/
+coverage/
+*.zip
+*.tar.gz
+*.bak
+*.tmp
+.DS_Store
+.vscode/
+.idea/
