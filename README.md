@@ -1,6 +1,3 @@
-# QQ 农场与牧场脚本
-
-Node.js 运行的农场、好友巡查与牧场自动化脚本，基于 [Xx1aoy1/qq-farm](https://github.com/Xx1aoy1/qq-farm) 修改和扩展。此目录是去敏发布草稿，上游基础代码的再分发授权尚待确认，详见 [来源与许可证](THIRD_PARTY_NOTICES.md)。未包含账号、登录链接、好友名单、真实抓包、日志或客户端 WASM。
 
 ## 项目来源与致谢
 
